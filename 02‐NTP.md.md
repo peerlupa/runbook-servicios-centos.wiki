@@ -11,5 +11,4 @@
 ```text
 allow all= 192.168.0.0/16
 local stratum 10
-<img width="886" height="737" alt="image" src="https://github.com/user-attachments/assets/633dd2e3-eddf-4a3d-bc7b-4aea6640ed0f" />
 
